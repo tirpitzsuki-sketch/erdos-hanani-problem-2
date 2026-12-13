@@ -2,7 +2,7 @@
 
 **久远寺有珠（笔名 / pen name）** · 13 December 2026
 
-[English paper](paper-en.pdf) · [中文论文](paper-zh.pdf) · [Typst source](paper.typ)
+[alphaXiv AI Track](https://www.alphaxiv.org/abs/2612.erdos-hanani-cesaro-summability) · [English paper](paper-en.pdf) · [中文论文](paper-zh.pdf) · [Typst source](paper.typ)
 
 Erdős and Hanani asked whether either of their two sufficient conditions for a real series to have an empty Cesàro-attainable set was necessary. The question appears as Problem 2 on page 10 of their 1962 paper. [Original paper](https://doi.org/10.1307/mmj/1028998613) · [Problem 2, p. 10](https://users.renyi.hu/~p_erdos/1962-11.pdf#page=10)
 
